@@ -1,0 +1,41 @@
+brand,model,type,transmission,fuelType,mileage,price,power
+Hyundai,Creta,SUV,Automatic,Petrol,18.5,1500000,115
+Hyundai,Venue,SUV,Manual,Petrol,19.0,1100000,100
+Hyundai,Verna,Sedan,Automatic,Petrol,20.6,1700000,115
+Hyundai,Exter,SUV,Manual,Petrol,19.4,850000,83
+Hyundai,i20,Hatchback,Manual,Petrol,20.0,900000,88
+Tata,Nexon,SUV,Manual,Petrol,20.0,1200000,120
+Tata,Punch,SUV,Manual,Petrol,18.8,800000,88
+Tata,Harrier,SUV,Automatic,Diesel,16.8,2200000,170
+Tata,Safari,SUV,Automatic,Diesel,16.3,2500000,170
+Tata,Altroz,Hatchback,Manual,Petrol,19.3,900000,88
+Maruti,Brezza,SUV,Manual,Petrol,19.8,1100000,103
+Maruti,Grand Vitara,SUV,Automatic,Hybrid,27.9,1800000,115
+Maruti,Baleno,Hatchback,Manual,Petrol,22.3,850000,90
+Maruti,Swift,Hatchback,Manual,Petrol,24.8,750000,82
+Maruti,Dzire,Sedan,Manual,Petrol,24.1,850000,90
+Honda,City,Sedan,Automatic,Petrol,18.4,1400000,121
+Honda,Amaze,Sedan,Manual,Petrol,18.6,900000,90
+Honda,Elevate,SUV,Manual,Petrol,15.3,1400000,121
+Honda,WRV,SUV,Manual,Diesel,23.7,1100000,100
+Honda,Jazz,Hatchback,Manual,Petrol,17.1,850000,90
+Mahindra,ScorpioN,SUV,Manual,Diesel,16.0,1800000,175
+Mahindra,XUV700,SUV,Automatic,Petrol,17.0,2200000,200
+Mahindra,XUV3XO,SUV,Manual,Petrol,18.5,1000000,110
+Mahindra,Thar,SUV,Manual,Diesel,15.2,1700000,130
+Mahindra,Bolero,SUV,Manual,Diesel,17.3,1000000,75
+Toyota,Innova Crysta,MUV,Manual,Diesel,15.6,2400000,150
+Toyota,Hyryder,SUV,Automatic,Hybrid,27.9,1900000,115
+Toyota,Glanza,Hatchback,Manual,Petrol,22.3,850000,90
+Toyota,Fortuner,SUV,Automatic,Diesel,14.6,4200000,204
+Toyota,Camry,Sedan,Automatic,Hybrid,25.0,5000000,218
+Kia,Seltos,SUV,Automatic,Petrol,17.9,1600000,115
+Kia,Sonet,SUV,Manual,Petrol,18.4,1000000,100
+Kia,Carens,MUV,Manual,Diesel,21.3,1400000,115
+Kia,EV6,SUV,Automatic,EV,528.0,6500000,325
+Volkswagen,Taigun,SUV,Manual,Petrol,18.1,1500000,115
+Volkswagen,Virtus,Sedan,Manual,Petrol,19.4,1600000,115
+Skoda,Kushaq,SUV,Manual,Petrol,18.0,1500000,115
+Skoda,Slavia,Sedan,Manual,Petrol,19.5,1500000,115
+MG,Hector,SUV,Automatic,Petrol,14.2,1900000,143
+MG,ZS EV,SUV,Automatic,EV,461.0,2500000,176
